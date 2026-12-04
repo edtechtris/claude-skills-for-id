@@ -1,6 +1,6 @@
 # Claude Skills for Instructional Design
 
-Six [Claude skills](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills) that take a course from raw source material to a Rise 360 build spec a developer can follow. Each skill turns a piece of instructional design judgment into rules Claude follows every time.
+Seven [Claude skills](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills) that take a course from raw source material to a Rise 360 build spec a developer can follow, plus the software screen captures that go in it. Each skill turns a piece of instructional design judgment into rules Claude follows every time.
 
 I built these for my own consulting work and use them on real client projects. Client details have been removed.
 
@@ -23,6 +23,7 @@ These skills set rules against each of these problems: trace every claim to a so
 | [scenario-design](skills/scenario-design) | Picks the simplest scenario structure that fits the goal (from 11 options) and writes choices a reasonable person might actually make. | Design |
 | [knowledge-check-writing](skills/knowledge-check-writing) | Matches question type to what the job requires, writes plausible distractors with no length tells, and writes feedback that explains why. | Design |
 | [rise-storyboard-handoff](skills/rise-storyboard-handoff) | Converts an approved Word storyboard into a block-by-block build spec. Copy stays verbatim. Missing fields are marked, never invented. | Build |
+| [screen-capture-best-practices](skills/screen-capture-best-practices) | Has Claude work the software and build the screen capture: setup questions, script and source content first, then a short sample to adjust before the full capture. Covers pacing, typing, cursor effects, blur and sharpness. | Build |
 | [rise-360](skills/rise-360) | Rise 360 reference: block catalog with required fields, accessibility, custom blocks, limitations and workarounds. | Reference |
 | [storyline360](skills/storyline360) | Storyline 360 reference: triggers, variables, layers, branching, visual design, JavaScript, LMS publishing. | Reference |
 
